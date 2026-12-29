@@ -1,0 +1,32 @@
+Metric	CategoryA	CategoryB	BP
+total_overlap_bp			3040860
+within_category_overlap_bp			1394169
+between_category_overlap_bp			1646691
+pairwise_overlap_bp	SINEs	Unknown	1151506
+pairwise_overlap_bp	LINEs/PLEs	SINEs	111862
+pairwise_overlap_bp	RC	SINEs	95973
+pairwise_overlap_bp	RC	Unknown	60634
+pairwise_overlap_bp	DNA	Unknown	49160
+pairwise_overlap_bp	SINEs	Structural_RNAs	38292
+pairwise_overlap_bp	SINEs	Satellite	37150
+pairwise_overlap_bp	LINEs/PLEs	Unknown	32940
+pairwise_overlap_bp	DNA	SINEs	32778
+pairwise_overlap_bp	Structural_RNAs	Unknown	29207
+pairwise_overlap_bp	LTRs	SINEs	19211
+pairwise_overlap_bp	LTRs	Unknown	17635
+pairwise_overlap_bp	Satellite	Unknown	15534
+pairwise_overlap_bp	LTRs	Satellite	4664
+pairwise_overlap_bp	LINEs/PLEs	RC	3967
+pairwise_overlap_bp	Low_complexity	Simple_repeat	1767
+pairwise_overlap_bp	DNA	RC	1200
+pairwise_overlap_bp	Satellite	Structural_RNAs	1163
+pairwise_overlap_bp	DNA	LINEs/PLEs	930
+pairwise_overlap_bp	RC	Structural_RNAs	773
+pairwise_overlap_bp	LTRs	Structural_RNAs	648
+pairwise_overlap_bp	DNA	Satellite	378
+pairwise_overlap_bp	DNA	LTRs	334
+pairwise_overlap_bp	LTRs	RC	181
+pairwise_overlap_bp	RC	Satellite	76
+pairwise_overlap_bp	LINEs/PLEs	Structural_RNAs	32
+pairwise_overlap_bp	LINEs/PLEs	LTRs	23
+pairwise_overlap_bp	LINEs/PLEs	Satellite	16
