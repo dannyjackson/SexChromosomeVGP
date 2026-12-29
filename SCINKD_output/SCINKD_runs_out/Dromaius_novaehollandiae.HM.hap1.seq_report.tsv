@@ -1,0 +1,273 @@
+assemblyAccession	assemblyUnit	assignedMoleculeLocationType	chrName	gcCount	gcPercent	genbankAccession	length	role	sequenceName
+GCA_036370855.1	Primary Assembly	Chromosome	1	88822673	40.5	CM072388.1	219529801	assembled-molecule	SUPER_1
+GCA_036370855.1	Primary Assembly	Chromosome	2	68845106	40.5	CM072389.1	170266025	assembled-molecule	SUPER_2
+GCA_036370855.1	Primary Assembly	Chromosome	3	53572728	40.5	CM072390.1	131771073	assembled-molecule	SUPER_3
+GCA_036370855.1	Primary Assembly	Chromosome	4	36016285	41.0	CM072391.1	87986023	assembled-molecule	SUPER_4
+GCA_036370855.1	Primary Assembly	Chromosome	5	33287608	42.5	CM072392.1	77929039	assembled-molecule	SUPER_5
+GCA_036370855.1	Primary Assembly	Chromosome	6	22192171	44.5	CM072393.1	49993374	assembled-molecule	SUPER_6
+GCA_036370855.1	Primary Assembly	Chromosome	7	21187585	43.0	CM072394.1	49168021	assembled-molecule	SUPER_7
+GCA_036370855.1	Primary Assembly	Chromosome	8	19221583	44.0	CM072395.1	43489013	assembled-molecule	SUPER_8
+GCA_036370855.1	Primary Assembly	Chromosome	9	16280104	45.0	CM072396.1	36193645	assembled-molecule	SUPER_9
+GCA_036370855.1	Primary Assembly	Chromosome	10	14008658	46.0	CM072397.1	30402320	assembled-molecule	SUPER_10
+GCA_036370855.1	Primary Assembly	Chromosome	11	12617847	45.0	CM072398.1	28048201	assembled-molecule	SUPER_11
+GCA_036370855.1	Primary Assembly	Chromosome	12	12173859	44.5	CM072399.1	27488047	assembled-molecule	SUPER_12
+GCA_036370855.1	Primary Assembly	Chromosome	13	11324175	43.5	CM072400.1	25914127	assembled-molecule	SUPER_13
+GCA_036370855.1	Primary Assembly	Chromosome	14	11701909	46.5	CM072401.1	25128939	assembled-molecule	SUPER_14
+GCA_036370855.1	Primary Assembly	Chromosome	15	10679848	45.0	CM072402.1	23763421	assembled-molecule	SUPER_15
+GCA_036370855.1	Primary Assembly	Chromosome	16	10503139	47.5	CM072403.1	22145535	assembled-molecule	SUPER_16
+GCA_036370855.1	Primary Assembly	Chromosome	17	9430293	47.0	CM072404.1	20034034	assembled-molecule	SUPER_17
+GCA_036370855.1	Primary Assembly	Chromosome	18	8122283	48.5	CM072405.1	16767706	assembled-molecule	SUPER_18
+GCA_036370855.1	Primary Assembly	Chromosome	19	7869474	48.5	CM072406.1	16283609	assembled-molecule	SUPER_19
+GCA_036370855.1	Primary Assembly	Chromosome	20	7037062	47.5	CM072407.1	14747216	assembled-molecule	SUPER_20
+GCA_036370855.1	Primary Assembly	Chromosome	21	6565040	50.0	CM072408.1	13084680	assembled-molecule	SUPER_21
+GCA_036370855.1	Primary Assembly	Chromosome	22	6292911	52.5	CM072409.1	11940151	assembled-molecule	SUPER_22
+GCA_036370855.1	Primary Assembly	Chromosome	23	6199620	52.0	CM072410.1	11893544	assembled-molecule	SUPER_23
+GCA_036370855.1	Primary Assembly	Chromosome	24	4996152	47.5	CM072411.1	10546449	assembled-molecule	SUPER_24
+GCA_036370855.1	Primary Assembly	Chromosome	25	4983343	53.0	CM072412.1	9410489	assembled-molecule	SUPER_25
+GCA_036370855.1	Primary Assembly	Chromosome	26	4653150	51.0	CM072413.1	9099505	assembled-molecule	SUPER_26
+GCA_036370855.1	Primary Assembly	Chromosome	27	4230252	51.5	CM072414.1	8246056	assembled-molecule	SUPER_27
+GCA_036370855.1	Primary Assembly	Chromosome	28	3285007	57.0	CM072415.1	5746275	assembled-molecule	SUPER_28
+GCA_036370855.1	Primary Assembly	Chromosome	29	2414244	56.5	CM072416.1	4280889	assembled-molecule	SUPER_29
+GCA_036370855.1	Primary Assembly	Chromosome	33	1214698	64.5	CM072417.1	1884840	assembled-molecule	SUPER_33
+GCA_036370855.1	Primary Assembly	Chromosome	30	1938608	58.5	CM072418.1	3309900	assembled-molecule	SUPER_30
+GCA_036370855.1	Primary Assembly	Chromosome	31	1360037	56.5	CM072419.1	2412280	assembled-molecule	SUPER_31
+GCA_036370855.1	Primary Assembly	Chromosome	W	29691061	41.5	CM072420.1	71775622	assembled-molecule	SUPER_W
+GCA_036370855.1	Primary Assembly	Chromosome	32	1379620	61.0	CM072421.1	2269930	assembled-molecule	SUPER_32
+GCA_036370855.1	Primary Assembly	Chromosome	Z	35170796	41.0	CM072422.1	85985397	assembled-molecule	SUPER_Z
+GCA_036370855.1	Primary Assembly	Chromosome	34	979369	65.0	CM072423.1	1507783	assembled-molecule	SUPER_34
+GCA_036370855.1	Primary Assembly	Chromosome	35	726860	70.0	CM072424.1	1040538	assembled-molecule	SUPER_35
+GCA_036370855.1	Primary Assembly	Chromosome	36	661054	67.0	CM072425.1	987576	assembled-molecule	SUPER_36
+GCA_036370855.1	Primary Assembly	Chromosome	37	464524	70.5	CM072426.1	660846	assembled-molecule	SUPER_37
+GCA_036370855.1	Primary Assembly	Chromosome	38	412359	69.5	CM072427.1	592864	assembled-molecule	SUPER_38
+GCA_036370855.1	Primary Assembly	Chromosome	39	261987	72.5	CM072428.1	362936	assembled-molecule	SUPER_39
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000043.1	27374	unplaced-scaffold	HAP1_SCAFFOLD_228
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000044.1	14617	unplaced-scaffold	HAP1_SCAFFOLD_268
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000045.1	34991	unplaced-scaffold	HAP1_SCAFFOLD_207
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000046.1	106052	unplaced-scaffold	HAP1_SCAFFOLD_132
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000047.1	66221	unplaced-scaffold	HAP1_SCAFFOLD_155
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000048.1	64623	unplaced-scaffold	HAP1_SCAFFOLD_157
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000049.1	942696	unplaced-scaffold	HAP1_SCAFFOLD_65
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000050.1	4912709	unplaced-scaffold	HAP1_SCAFFOLD_31
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000051.1	24019	unplaced-scaffold	HAP1_SCAFFOLD_238
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000052.1	53453	unplaced-scaffold	HAP1_SCAFFOLD_173
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000053.1	83098	unplaced-scaffold	HAP1_SCAFFOLD_143
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000054.1	122196	unplaced-scaffold	HAP1_SCAFFOLD_122
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000055.1	236015	unplaced-scaffold	HAP1_SCAFFOLD_98
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000056.1	35284	unplaced-scaffold	HAP1_SCAFFOLD_205
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000057.1	59927	unplaced-scaffold	HAP1_SCAFFOLD_162
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000058.1	73918	unplaced-scaffold	HAP1_SCAFFOLD_148
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000059.1	47243	unplaced-scaffold	HAP1_SCAFFOLD_178
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000060.1	26137	unplaced-scaffold	HAP1_SCAFFOLD_233
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000061.1	421093	unplaced-scaffold	HAP1_SCAFFOLD_85
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000062.1	1443818	unplaced-scaffold	HAP1_SCAFFOLD_53
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000063.1	509470	unplaced-scaffold	HAP1_SCAFFOLD_78
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000064.1	140952	unplaced-scaffold	HAP1_SCAFFOLD_115
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000065.1	1365013	unplaced-scaffold	HAP1_SCAFFOLD_56
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000066.1	135745	unplaced-scaffold	HAP1_SCAFFOLD_117
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000067.1	15883	unplaced-scaffold	HAP1_SCAFFOLD_263
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000068.1	11299	unplaced-scaffold	HAP1_SCAFFOLD_272
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000069.1	23561	unplaced-scaffold	HAP1_SCAFFOLD_242
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000070.1	29619	unplaced-scaffold	HAP1_SCAFFOLD_223
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000071.1	1159865	unplaced-scaffold	HAP1_SCAFFOLD_60
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000072.1	26277	unplaced-scaffold	HAP1_SCAFFOLD_232
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000073.1	112771	unplaced-scaffold	HAP1_SCAFFOLD_128
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000074.1	37504	unplaced-scaffold	HAP1_SCAFFOLD_195
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000075.1	186363	unplaced-scaffold	HAP1_SCAFFOLD_107
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000076.1	56394	unplaced-scaffold	HAP1_SCAFFOLD_168
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000077.1	18818	unplaced-scaffold	HAP1_SCAFFOLD_255
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000078.1	17471	unplaced-scaffold	HAP1_SCAFFOLD_257
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000079.1	40824	unplaced-scaffold	HAP1_SCAFFOLD_189
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000080.1	1340129	unplaced-scaffold	HAP1_SCAFFOLD_57
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000081.1	11278	unplaced-scaffold	HAP1_SCAFFOLD_273
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000082.1	22451	unplaced-scaffold	HAP1_SCAFFOLD_243
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000083.1	29659	unplaced-scaffold	HAP1_SCAFFOLD_222
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000084.1	37160	unplaced-scaffold	HAP1_SCAFFOLD_197
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000085.1	189732	unplaced-scaffold	HAP1_SCAFFOLD_105
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000086.1	16494	unplaced-scaffold	HAP1_SCAFFOLD_262
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000087.1	782996	unplaced-scaffold	HAP1_SCAFFOLD_69
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000088.1	91455	unplaced-scaffold	HAP1_SCAFFOLD_138
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000089.1	104705	unplaced-scaffold	HAP1_SCAFFOLD_133
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000090.1	20131	unplaced-scaffold	HAP1_SCAFFOLD_248
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000091.1	9012	unplaced-scaffold	HAP1_SCAFFOLD_278
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000092.1	5527117	unplaced-scaffold	HAP1_SCAFFOLD_29
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000093.1	31154	unplaced-scaffold	HAP1_SCAFFOLD_215
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000094.1	5505698	unplaced-scaffold	HAP1_SCAFFOLD_30
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000095.1	30615	unplaced-scaffold	HAP1_SCAFFOLD_217
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000096.1	59334	unplaced-scaffold	HAP1_SCAFFOLD_163
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000097.1	54398	unplaced-scaffold	HAP1_SCAFFOLD_172
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000098.1	120883	unplaced-scaffold	HAP1_SCAFFOLD_123
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000099.1	89070	unplaced-scaffold	HAP1_SCAFFOLD_142
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000100.1	505819	unplaced-scaffold	HAP1_SCAFFOLD_80
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000101.1	88996	unplaced-scaffold	HAP1_SCAFFOLD_141
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000102.1	3069114	unplaced-scaffold	HAP1_SCAFFOLD_38
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000103.1	27039	unplaced-scaffold	HAP1_SCAFFOLD_230
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000104.1	54745	unplaced-scaffold	HAP1_SCAFFOLD_171
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000105.1	30502	unplaced-scaffold	HAP1_SCAFFOLD_219
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000106.1	22288	unplaced-scaffold	HAP1_SCAFFOLD_244
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000107.1	11118	unplaced-scaffold	HAP1_SCAFFOLD_274
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000108.1	100474	unplaced-scaffold	HAP1_SCAFFOLD_136
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000109.1	358428	unplaced-scaffold	HAP1_SCAFFOLD_88
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000110.1	57330	unplaced-scaffold	HAP1_SCAFFOLD_166
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000111.1	114096	unplaced-scaffold	HAP1_SCAFFOLD_126
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000112.1	29986	unplaced-scaffold	HAP1_SCAFFOLD_220
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000113.1	16628	unplaced-scaffold	HAP1_SCAFFOLD_260
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000114.1	29672	unplaced-scaffold	HAP1_SCAFFOLD_221
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000115.1	16537	unplaced-scaffold	HAP1_SCAFFOLD_261
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000116.1	252790	unplaced-scaffold	HAP1_SCAFFOLD_95
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000117.1	36785	unplaced-scaffold	HAP1_SCAFFOLD_199
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000118.1	117476	unplaced-scaffold	HAP1_SCAFFOLD_124
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000119.1	58225	unplaced-scaffold	HAP1_SCAFFOLD_164
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000120.1	17429	unplaced-scaffold	HAP1_SCAFFOLD_259
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000121.1	41465	unplaced-scaffold	HAP1_SCAFFOLD_187
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000122.1	2524189	unplaced-scaffold	HAP1_SCAFFOLD_42
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000123.1	834108	unplaced-scaffold	HAP1_SCAFFOLD_68
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000124.1	102739	unplaced-scaffold	HAP1_SCAFFOLD_134
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000125.1	21947	unplaced-scaffold	HAP1_SCAFFOLD_246
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000126.1	753400	unplaced-scaffold	HAP1_SCAFFOLD_71
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000127.1	10509	unplaced-scaffold	HAP1_SCAFFOLD_276
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000128.1	41687	unplaced-scaffold	HAP1_SCAFFOLD_185
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000129.1	171853	unplaced-scaffold	HAP1_SCAFFOLD_109
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000130.1	89237	unplaced-scaffold	HAP1_SCAFFOLD_140
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000131.1	26328	unplaced-scaffold	HAP1_SCAFFOLD_231
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000132.1	54851	unplaced-scaffold	HAP1_SCAFFOLD_170
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000133.1	776062	unplaced-scaffold	HAP1_SCAFFOLD_70
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000134.1	23862	unplaced-scaffold	HAP1_SCAFFOLD_241
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000135.1	106513	unplaced-scaffold	HAP1_SCAFFOLD_130
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000136.1	12169	unplaced-scaffold	HAP1_SCAFFOLD_271
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000137.1	25170	unplaced-scaffold	HAP1_SCAFFOLD_236
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000138.1	82741	unplaced-scaffold	HAP1_SCAFFOLD_144
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000139.1	52250	unplaced-scaffold	HAP1_SCAFFOLD_174
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000140.1	14950	unplaced-scaffold	HAP1_SCAFFOLD_266
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000141.1	28577	unplaced-scaffold	HAP1_SCAFFOLD_226
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000142.1	124913	unplaced-scaffold	HAP1_SCAFFOLD_120
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000143.1	509166	unplaced-scaffold	HAP1_SCAFFOLD_79
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000144.1	62865	unplaced-scaffold	HAP1_SCAFFOLD_160
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000145.1	124326	unplaced-scaffold	HAP1_SCAFFOLD_121
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000146.1	60380	unplaced-scaffold	HAP1_SCAFFOLD_161
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000147.1	29598	unplaced-scaffold	HAP1_SCAFFOLD_224
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000148.1	15087	unplaced-scaffold	HAP1_SCAFFOLD_264
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000149.1	63674	unplaced-scaffold	HAP1_SCAFFOLD_159
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000150.1	234091	unplaced-scaffold	HAP1_SCAFFOLD_99
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000151.1	76750	unplaced-scaffold	HAP1_SCAFFOLD_146
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000152.1	49893	unplaced-scaffold	HAP1_SCAFFOLD_176
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000153.1	291808	unplaced-scaffold	HAP1_SCAFFOLD_90
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000154.1	26134	unplaced-scaffold	HAP1_SCAFFOLD_234
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000155.1	34066	unplaced-scaffold	HAP1_SCAFFOLD_209
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000156.1	23976	unplaced-scaffold	HAP1_SCAFFOLD_240
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000157.1	13747	unplaced-scaffold	HAP1_SCAFFOLD_270
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000158.1	106413	unplaced-scaffold	HAP1_SCAFFOLD_131
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000159.1	3555897	unplaced-scaffold	HAP1_SCAFFOLD_37
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000160.1	43271	unplaced-scaffold	HAP1_SCAFFOLD_181
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000161.1	150855	unplaced-scaffold	HAP1_SCAFFOLD_113
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000162.1	19124	unplaced-scaffold	HAP1_SCAFFOLD_252
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000163.1	34290	unplaced-scaffold	HAP1_SCAFFOLD_208
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000164.1	14834	unplaced-scaffold	HAP1_SCAFFOLD_267
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000165.1	39829	unplaced-scaffold	HAP1_SCAFFOLD_192
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000166.1	6032	unplaced-scaffold	HAP1_SCAFFOLD_284
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000167.1	27540	unplaced-scaffold	HAP1_SCAFFOLD_227
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000168.1	25598	unplaced-scaffold	HAP1_SCAFFOLD_235
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000169.1	430225	unplaced-scaffold	HAP1_SCAFFOLD_84
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000170.1	359897	unplaced-scaffold	HAP1_SCAFFOLD_87
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000171.1	24351	unplaced-scaffold	HAP1_SCAFFOLD_237
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000172.1	15067	unplaced-scaffold	HAP1_SCAFFOLD_265
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000173.1	227340	unplaced-scaffold	HAP1_SCAFFOLD_102
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000174.1	29305	unplaced-scaffold	HAP1_SCAFFOLD_225
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000175.1	64314	unplaced-scaffold	HAP1_SCAFFOLD_158
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000176.1	8080006	unplaced-scaffold	HAP1_SCAFFOLD_27
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000177.1	33628	unplaced-scaffold	HAP1_SCAFFOLD_212
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000178.1	68105	unplaced-scaffold	HAP1_SCAFFOLD_153
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000179.1	1186342	unplaced-scaffold	HAP1_SCAFFOLD_59
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000180.1	74351	unplaced-scaffold	HAP1_SCAFFOLD_147
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000181.1	47969	unplaced-scaffold	HAP1_SCAFFOLD_177
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000182.1	998407	unplaced-scaffold	HAP1_SCAFFOLD_64
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000183.1	855726	unplaced-scaffold	HAP1_SCAFFOLD_67
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000184.1	80793	unplaced-scaffold	HAP1_SCAFFOLD_145
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000185.1	50485	unplaced-scaffold	HAP1_SCAFFOLD_175
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000186.1	35487	unplaced-scaffold	HAP1_SCAFFOLD_203
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000187.1	45123	unplaced-scaffold	HAP1_SCAFFOLD_180
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000188.1	135690	unplaced-scaffold	HAP1_SCAFFOLD_118
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000189.1	68479	unplaced-scaffold	HAP1_SCAFFOLD_152
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000190.1	7789	unplaced-scaffold	HAP1_SCAFFOLD_281
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000191.1	1032141	unplaced-scaffold	HAP1_SCAFFOLD_62
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000192.1	102177	unplaced-scaffold	HAP1_SCAFFOLD_135
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000193.1	866373	unplaced-scaffold	HAP1_SCAFFOLD_66
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000194.1	56713	unplaced-scaffold	HAP1_SCAFFOLD_167
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000195.1	179640	unplaced-scaffold	HAP1_SCAFFOLD_108
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000196.1	41867	unplaced-scaffold	HAP1_SCAFFOLD_184
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000197.1	1819726	unplaced-scaffold	HAP1_SCAFFOLD_48
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000198.1	1599460	unplaced-scaffold	HAP1_SCAFFOLD_51
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000199.1	57965	unplaced-scaffold	HAP1_SCAFFOLD_165
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000200.1	37085	unplaced-scaffold	HAP1_SCAFFOLD_198
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000201.1	35576	unplaced-scaffold	HAP1_SCAFFOLD_202
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000202.1	116621	unplaced-scaffold	HAP1_SCAFFOLD_125
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000203.1	1022257	unplaced-scaffold	HAP1_SCAFFOLD_63
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000204.1	97058	unplaced-scaffold	HAP1_SCAFFOLD_137
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000205.1	17441	unplaced-scaffold	HAP1_SCAFFOLD_258
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000206.1	19046	unplaced-scaffold	HAP1_SCAFFOLD_253
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000207.1	4025397	unplaced-scaffold	HAP1_SCAFFOLD_36
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000208.1	4905241	unplaced-scaffold	HAP1_SCAFFOLD_32
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000209.1	21816	unplaced-scaffold	HAP1_SCAFFOLD_247
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000210.1	1410865	unplaced-scaffold	HAP1_SCAFFOLD_55
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000211.1	9132	unplaced-scaffold	HAP1_SCAFFOLD_277
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000212.1	39475	unplaced-scaffold	HAP1_SCAFFOLD_193
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000213.1	21983	unplaced-scaffold	HAP1_SCAFFOLD_245
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000214.1	10903	unplaced-scaffold	HAP1_SCAFFOLD_275
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000215.1	41526	unplaced-scaffold	HAP1_SCAFFOLD_186
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000216.1	218589	unplaced-scaffold	HAP1_SCAFFOLD_103
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000217.1	4515075	unplaced-scaffold	HAP1_SCAFFOLD_33
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000218.1	30548	unplaced-scaffold	HAP1_SCAFFOLD_218
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000219.1	8302	unplaced-scaffold	HAP1_SCAFFOLD_280
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000220.1	70489	unplaced-scaffold	HAP1_SCAFFOLD_150
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000221.1	37499	unplaced-scaffold	HAP1_SCAFFOLD_196
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000222.1	17895	unplaced-scaffold	HAP1_SCAFFOLD_256
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000223.1	36512	unplaced-scaffold	HAP1_SCAFFOLD_200
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000224.1	32335	unplaced-scaffold	HAP1_SCAFFOLD_214
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000225.1	8851	unplaced-scaffold	HAP1_SCAFFOLD_279
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000226.1	19629	unplaced-scaffold	HAP1_SCAFFOLD_249
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000227.1	153519	unplaced-scaffold	HAP1_SCAFFOLD_111
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000228.1	237777	unplaced-scaffold	HAP1_SCAFFOLD_97
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000229.1	255628	unplaced-scaffold	HAP1_SCAFFOLD_94
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000230.1	42654	unplaced-scaffold	HAP1_SCAFFOLD_183
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000231.1	189715	unplaced-scaffold	HAP1_SCAFFOLD_106
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000232.1	210547	unplaced-scaffold	HAP1_SCAFFOLD_104
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000233.1	166035	unplaced-scaffold	HAP1_SCAFFOLD_110
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000234.1	41160	unplaced-scaffold	HAP1_SCAFFOLD_188
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000235.1	2924387	unplaced-scaffold	HAP1_SCAFFOLD_40
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000236.1	35707	unplaced-scaffold	HAP1_SCAFFOLD_201
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000237.1	90408	unplaced-scaffold	HAP1_SCAFFOLD_139
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000238.1	657141	unplaced-scaffold	HAP1_SCAFFOLD_74
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000239.1	30959	unplaced-scaffold	HAP1_SCAFFOLD_216
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000240.1	109855	unplaced-scaffold	HAP1_SCAFFOLD_129
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000241.1	18863	unplaced-scaffold	HAP1_SCAFFOLD_254
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000242.1	56161	unplaced-scaffold	HAP1_SCAFFOLD_169
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000243.1	69406	unplaced-scaffold	HAP1_SCAFFOLD_151
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000244.1	6956	unplaced-scaffold	HAP1_SCAFFOLD_282
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000245.1	37655	unplaced-scaffold	HAP1_SCAFFOLD_194
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000246.1	1680171	unplaced-scaffold	HAP1_SCAFFOLD_49
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000247.1	40062	unplaced-scaffold	HAP1_SCAFFOLD_190
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000248.1	66027	unplaced-scaffold	HAP1_SCAFFOLD_156
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000249.1	648337	unplaced-scaffold	HAP1_SCAFFOLD_76
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000250.1	233304	unplaced-scaffold	HAP1_SCAFFOLD_100
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000251.1	144283	unplaced-scaffold	HAP1_SCAFFOLD_114
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000252.1	46701	unplaced-scaffold	HAP1_SCAFFOLD_179
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000253.1	2642285	unplaced-scaffold	HAP1_SCAFFOLD_41
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000254.1	1244013	unplaced-scaffold	HAP1_SCAFFOLD_58
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000255.1	72214	unplaced-scaffold	HAP1_SCAFFOLD_149
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000256.1	6289	unplaced-scaffold	HAP1_SCAFFOLD_283
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000257.1	35009	unplaced-scaffold	HAP1_SCAFFOLD_206
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000258.1	33749	unplaced-scaffold	HAP1_SCAFFOLD_211
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000259.1	260536	unplaced-scaffold	HAP1_SCAFFOLD_93
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000260.1	35477	unplaced-scaffold	HAP1_SCAFFOLD_204
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000261.1	33822	unplaced-scaffold	HAP1_SCAFFOLD_210
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000262.1	137873	unplaced-scaffold	HAP1_SCAFFOLD_116
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000263.1	232015	unplaced-scaffold	HAP1_SCAFFOLD_101
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000264.1	24012	unplaced-scaffold	HAP1_SCAFFOLD_239
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000265.1	39835	unplaced-scaffold	HAP1_SCAFFOLD_191
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000266.1	2359551	unplaced-scaffold	HAP1_SCAFFOLD_45
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000267.1	27051	unplaced-scaffold	HAP1_SCAFFOLD_229
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000268.1	67041	unplaced-scaffold	HAP1_SCAFFOLD_154
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000269.1	14338	unplaced-scaffold	HAP1_SCAFFOLD_269
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000270.1	43007	unplaced-scaffold	HAP1_SCAFFOLD_182
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000271.1	264532	unplaced-scaffold	HAP1_SCAFFOLD_92
+GCA_036370855.1	Primary Assembly	Chromosome	Un			JAZAQV010000272.1	19212	unplaced-scaffold	HAP1_SCAFFOLD_251
+GCA_036370855.1	non-nuclear	Mitochondrion	MT	7222	43.0	CM072429.1	16780	assembled-molecule	ptg000003l_rc_rotated

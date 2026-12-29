@@ -1,0 +1,24 @@
+assemblyAccession	assemblyUnit	assignedMoleculeLocationType	chrName	gcCount	gcPercent	genbankAccession	length	role	sequenceName
+GCA_028858805.2	Primary Assembly	Chromosome	1	97559614	42.0	CM054411.2	233523103	assembled-molecule	chr1_hap2_hsa1
+GCA_028858805.2	Primary Assembly	Chromosome	2	79417888	39.5	CM068903.1	200342395	assembled-molecule	chr2_hap2_hsa3
+GCA_028858805.2	Primary Assembly	Chromosome	3	74348080	38.5	CM054414.2	193341695	assembled-molecule	chr3_hap2_hsa4
+GCA_028858805.2	Primary Assembly	Chromosome	4	71035799	39.5	CM054415.2	179313117	assembled-molecule	chr4_hap2_hsa5
+GCA_028858805.2	Primary Assembly	Chromosome	5	71057821	39.5	CM054416.2	180078680	assembled-molecule	chr5_hap2_hsa6
+GCA_028858805.2	Primary Assembly	Chromosome	6	68571530	40.5	CM054417.2	168845880	assembled-molecule	chr6_hap2_hsa7
+GCA_028858805.2	Primary Assembly	Chromosome	7	65765520	40.0	CM054418.2	164843013	assembled-molecule	chr7_hap2_hsa8
+GCA_028858805.2	Primary Assembly	Chromosome	8	60476307	41.0	CM054419.2	147433987	assembled-molecule	chr8_hap2_hsa10
+GCA_028858805.2	Primary Assembly	Chromosome	9	56498711	41.5	CM054420.2	136439545	assembled-molecule	chr9_hap2_hsa11
+GCA_028858805.2	Primary Assembly	Chromosome	10	56309371	40.5	CM054421.2	138751773	assembled-molecule	chr10_hap2_hsa12
+GCA_028858805.2	Primary Assembly	Chromosome	11	50295800	41.0	CM054422.2	122000606	assembled-molecule	chr11_hap2_hsa9
+GCA_028858805.2	Primary Assembly	Chromosome	12	51179569	40.5	CM054423.2	126935857	assembled-molecule	chr12_hap2_hsa2a
+GCA_028858805.2	Primary Assembly	Chromosome	13	55373879	39.5	CM054424.2	140842815	assembled-molecule	chr13_hap2_hsa2b
+GCA_028858805.2	Primary Assembly	Chromosome	14	44954395	38.5	CM054425.2	117995886	assembled-molecule	chr14_hap2_hsa13
+GCA_028858805.2	Primary Assembly	Chromosome	15	40720531	40.0	CM054426.2	102708101	assembled-molecule	chr15_hap2_hsa14
+GCA_028858805.2	Primary Assembly	Chromosome	16	40362840	41.5	CM054427.2	97712329	assembled-molecule	chr16_hap2_hsa15
+GCA_028858805.2	Primary Assembly	Chromosome	17	35726148	39.5	CM054428.2	91956294	assembled-molecule	chr17_hap2_hsa18
+GCA_028858805.2	Primary Assembly	Chromosome	18	43606024	43.0	CM054429.2	100838620	assembled-molecule	chr18_hap2_hsa16
+GCA_028858805.2	Primary Assembly	Chromosome	19	42999648	44.5	CM054430.2	97071989	assembled-molecule	chr19_hap2_hsa17
+GCA_028858805.2	Primary Assembly	Chromosome	20	33555755	45.5	CM054431.2	73832502	assembled-molecule	chr20_hap2_hsa19
+GCA_028858805.2	Primary Assembly	Chromosome	21	33419537	42.5	CM054432.2	78790912	assembled-molecule	chr21_hap2_hsa20
+GCA_028858805.2	Primary Assembly	Chromosome	22	19327302	40.0	CM054433.2	49554819	assembled-molecule	chr22_hap2_hsa21
+GCA_028858805.2	Primary Assembly	Chromosome	23	23831280	44.0	CM068904.1	55318256	assembled-molecule	chr23_hap2_hsa22

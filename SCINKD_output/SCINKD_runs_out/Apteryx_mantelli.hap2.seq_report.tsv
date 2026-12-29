@@ -1,0 +1,350 @@
+assemblyAccession	assemblyUnit	assignedMoleculeLocationType	chrName	gcCount	gcPercent	genbankAccession	length	role	sequenceName
+GCA_036417975.1	Primary Assembly	Chromosome	1	89456648	40.0	CM071166.1	222809338	assembled-molecule	SUPER_1
+GCA_036417975.1	Primary Assembly	Chromosome	2	69960825	40.0	CM071167.1	174297846	assembled-molecule	SUPER_2
+GCA_036417975.1	Primary Assembly	Chromosome	3	58297166	41.0	CM071168.1	141869744	assembled-molecule	SUPER_3
+GCA_036417975.1	Primary Assembly	Chromosome	4	39905090	42.5	CM071169.1	94018902	assembled-molecule	SUPER_4
+GCA_036417975.1	Primary Assembly	Chromosome	5	35528150	40.5	CM071170.1	88126246	assembled-molecule	SUPER_5
+GCA_036417975.1	Primary Assembly	Chromosome	6	22641280	43.0	CM071171.1	52837235	assembled-molecule	SUPER_6
+GCA_036417975.1	Primary Assembly	Chromosome	7	20038077	43.0	CM071172.1	46819894	assembled-molecule	SUPER_7
+GCA_036417975.1	Primary Assembly	Chromosome	8	18355857	43.5	CM071173.1	42351276	assembled-molecule	SUPER_8
+GCA_036417975.1	Primary Assembly	Chromosome	9	14376889	43.0	CM071174.1	33348230	assembled-molecule	SUPER_9
+GCA_036417975.1	Primary Assembly	Chromosome	10	13882413	45.0	CM071175.1	30888136	assembled-molecule	SUPER_10
+GCA_036417975.1	Primary Assembly	Chromosome	11	8678559	54.0	CM071176.1	16083794	assembled-molecule	SUPER_11
+GCA_036417975.1	Primary Assembly	Chromosome	12	11867814	43.5	CM071177.1	27278101	assembled-molecule	SUPER_12
+GCA_036417975.1	Primary Assembly	Chromosome	13	12662710	44.5	CM071178.1	28571372	assembled-molecule	SUPER_13
+GCA_036417975.1	Primary Assembly	Chromosome	14	12465116	45.5	CM071179.1	27341379	assembled-molecule	SUPER_14
+GCA_036417975.1	Primary Assembly	Chromosome	15	11746519	44.0	CM071180.1	26818996	assembled-molecule	SUPER_15
+GCA_036417975.1	Primary Assembly	Chromosome	16	11041430	45.5	CM071181.1	24200910	assembled-molecule	SUPER_16
+GCA_036417975.1	Primary Assembly	Chromosome	17	9753492	46.5	CM071182.1	20899570	assembled-molecule	SUPER_17
+GCA_036417975.1	Primary Assembly	Chromosome	18	9120587	46.5	CM071183.1	19669495	assembled-molecule	SUPER_18
+GCA_036417975.1	Primary Assembly	Chromosome	19	8234950	47.5	CM071184.1	17284823	assembled-molecule	SUPER_19
+GCA_036417975.1	Primary Assembly	Chromosome	20	10326516	52.5	CM071185.1	19670134	assembled-molecule	SUPER_20
+GCA_036417975.1	Primary Assembly	Chromosome	21	7965553	48.5	CM071186.1	16356559	assembled-molecule	SUPER_21
+GCA_036417975.1	Primary Assembly	Chromosome	22	6599847	46.5	CM071187.1	14155569	assembled-molecule	SUPER_22
+GCA_036417975.1	Primary Assembly	Chromosome	23	7431177	50.5	CM071188.1	14716750	assembled-molecule	SUPER_23
+GCA_036417975.1	Primary Assembly	Chromosome	24	7124041	53.0	CM071189.1	13437514	assembled-molecule	SUPER_24
+GCA_036417975.1	Primary Assembly	Chromosome	25	5902046	50.5	CM071190.1	11714556	assembled-molecule	SUPER_25
+GCA_036417975.1	Primary Assembly	Chromosome	26	6503412	48.0	CM071191.1	13559255	assembled-molecule	SUPER_26
+GCA_036417975.1	Primary Assembly	Chromosome	27	5384906	51.0	CM071192.1	10592413	assembled-molecule	SUPER_27
+GCA_036417975.1	Primary Assembly	Chromosome	28	4970476	51.5	CM071193.1	9665429	assembled-molecule	SUPER_28
+GCA_036417975.1	Primary Assembly	Chromosome	29	3332445	48.5	CM071194.1	6844936	assembled-molecule	SUPER_29
+GCA_036417975.1	Primary Assembly	Chromosome	30	4356804	53.5	CM071195.1	8166604	assembled-molecule	SUPER_30
+GCA_036417975.1	Primary Assembly	Chromosome	31	2357482	57.0	CM071196.1	4125688	assembled-molecule	SUPER_31
+GCA_036417975.1	Primary Assembly	Chromosome	32	1778651	57.0	CM071197.1	3130794	assembled-molecule	SUPER_32
+GCA_036417975.1	Primary Assembly	Chromosome	33	2829686	58.5	CM071198.1	4822751	assembled-molecule	SUPER_33
+GCA_036417975.1	Primary Assembly	Chromosome	34	937959	55.0	CM071199.1	1704517	assembled-molecule	SUPER_34
+GCA_036417975.1	Primary Assembly	Chromosome	35	1096826	64.0	CM071200.1	1716966	assembled-molecule	SUPER_35
+GCA_036417975.1	Primary Assembly	Chromosome	36	739044	60.5	CM071201.1	1223428	assembled-molecule	SUPER_36
+GCA_036417975.1	Primary Assembly	Chromosome	37	415898	66.5	CM071202.1	623766	assembled-molecule	SUPER_37
+GCA_036417975.1	Primary Assembly	Chromosome	38	277980	68.0	CM071203.1	408728	assembled-molecule	SUPER_38
+GCA_036417975.1	Primary Assembly	Chromosome	39	372080	62.0	CM071204.1	600316	assembled-molecule	SUPER_39
+GCA_036417975.1	Primary Assembly	Chromosome	40	454350	68.0	CM071205.1	669089	assembled-molecule	SUPER_40
+GCA_036417975.1	Primary Assembly	Chromosome	41	288034	68.0	CM071206.1	422926	assembled-molecule	SUPER_41
+GCA_036417975.1	Primary Assembly	Chromosome	42	65929	63.0	CM071207.1	104639	assembled-molecule	SUPER_42
+GCA_036417975.1	Primary Assembly	Chromosome	Z	37174530	41.0	CM071208.1	90881787	assembled-molecule	SUPER_Z
+GCA_036417975.1	Primary Assembly	Chromosome	11			JAYMGR010000020.1	7312959	unlocalized-scaffold	SUPER_11_unloc_1
+GCA_036417975.1	Primary Assembly	Chromosome	11			JAYMGR010000021.1	3085274	unlocalized-scaffold	SUPER_11_unloc_2
+GCA_036417975.1	Primary Assembly	Chromosome	11			JAYMGR010000022.1	2243961	unlocalized-scaffold	SUPER_11_unloc_3
+GCA_036417975.1	Primary Assembly	Chromosome	38			JAYMGR010000052.1	95655	unlocalized-scaffold	SUPER_38_unloc_1
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000005.1	1680937	unlocalized-scaffold	SUPER_Z_unloc_1
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000006.1	1336049	unlocalized-scaffold	SUPER_Z_unloc_2
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000007.1	1188114	unlocalized-scaffold	SUPER_Z_unloc_3
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000008.1	893329	unlocalized-scaffold	SUPER_Z_unloc_4
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000009.1	884078	unlocalized-scaffold	SUPER_Z_unloc_5
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000010.1	704242	unlocalized-scaffold	SUPER_Z_unloc_6
+GCA_036417975.1	Primary Assembly	Chromosome	Z			JAYMGR010000011.1	690572	unlocalized-scaffold	SUPER_Z_unloc_7
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000055.1	48286	unplaced-scaffold	HAP2_SCAFFOLD_328
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000056.1	110754	unplaced-scaffold	HAP2_SCAFFOLD_242
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000057.1	72631	unplaced-scaffold	HAP2_SCAFFOLD_287
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000058.1	55016	unplaced-scaffold	HAP2_SCAFFOLD_317
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000059.1	128661	unplaced-scaffold	HAP2_SCAFFOLD_226
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000060.1	229543	unplaced-scaffold	HAP2_SCAFFOLD_176
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000061.1	52985	unplaced-scaffold	HAP2_SCAFFOLD_321
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000062.1	85772	unplaced-scaffold	HAP2_SCAFFOLD_265
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000063.1	141489	unplaced-scaffold	HAP2_SCAFFOLD_215
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000064.1	53201	unplaced-scaffold	HAP2_SCAFFOLD_320
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000065.1	372623	unplaced-scaffold	HAP2_SCAFFOLD_145
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000066.1	9090416	unplaced-scaffold	HAP2_SCAFFOLD_36
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000067.1	51698	unplaced-scaffold	HAP2_SCAFFOLD_323
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000068.1	155066	unplaced-scaffold	HAP2_SCAFFOLD_204
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000069.1	443010	unplaced-scaffold	HAP2_SCAFFOLD_137
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000070.1	66149	unplaced-scaffold	HAP2_SCAFFOLD_297
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000071.1	734402	unplaced-scaffold	HAP2_SCAFFOLD_97
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000072.1	59873	unplaced-scaffold	HAP2_SCAFFOLD_308
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000073.1	339054	unplaced-scaffold	HAP2_SCAFFOLD_151
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000074.1	349978	unplaced-scaffold	HAP2_SCAFFOLD_149
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000075.1	153609	unplaced-scaffold	HAP2_SCAFFOLD_206
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000076.1	1740614	unplaced-scaffold	HAP2_SCAFFOLD_59
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000077.1	62405	unplaced-scaffold	HAP2_SCAFFOLD_301
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000078.1	319629	unplaced-scaffold	HAP2_SCAFFOLD_158
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000079.1	242429	unplaced-scaffold	HAP2_SCAFFOLD_174
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000080.1	324271	unplaced-scaffold	HAP2_SCAFFOLD_153
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000081.1	62470	unplaced-scaffold	HAP2_SCAFFOLD_300
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000082.1	135882	unplaced-scaffold	HAP2_SCAFFOLD_219
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000083.1	80804	unplaced-scaffold	HAP2_SCAFFOLD_269
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000084.1	61629	unplaced-scaffold	HAP2_SCAFFOLD_303
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000085.1	132180	unplaced-scaffold	HAP2_SCAFFOLD_224
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000086.1	43639	unplaced-scaffold	HAP2_SCAFFOLD_332
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000087.1	1393510	unplaced-scaffold	HAP2_SCAFFOLD_72
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000088.1	341825	unplaced-scaffold	HAP2_SCAFFOLD_150
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000089.1	180331	unplaced-scaffold	HAP2_SCAFFOLD_192
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000090.1	50961	unplaced-scaffold	HAP2_SCAFFOLD_324
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000091.1	121763	unplaced-scaffold	HAP2_SCAFFOLD_232
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000092.1	160706	unplaced-scaffold	HAP2_SCAFFOLD_203
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000093.1	70524	unplaced-scaffold	HAP2_SCAFFOLD_289
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000094.1	53409	unplaced-scaffold	HAP2_SCAFFOLD_319
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000095.1	971054	unplaced-scaffold	HAP2_SCAFFOLD_83
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000096.1	169783	unplaced-scaffold	HAP2_SCAFFOLD_200
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000097.1	169372	unplaced-scaffold	HAP2_SCAFFOLD_201
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000098.1	1606926	unplaced-scaffold	HAP2_SCAFFOLD_67
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000099.1	66979	unplaced-scaffold	HAP2_SCAFFOLD_295
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000100.1	321730	unplaced-scaffold	HAP2_SCAFFOLD_156
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000101.1	448334	unplaced-scaffold	HAP2_SCAFFOLD_135
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000102.1	60324	unplaced-scaffold	HAP2_SCAFFOLD_306
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000103.1	148220	unplaced-scaffold	HAP2_SCAFFOLD_208
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000104.1	60964	unplaced-scaffold	HAP2_SCAFFOLD_304
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000105.1	133046	unplaced-scaffold	HAP2_SCAFFOLD_223
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000106.1	62698	unplaced-scaffold	HAP2_SCAFFOLD_299
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000107.1	251691	unplaced-scaffold	HAP2_SCAFFOLD_170
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000108.1	203617	unplaced-scaffold	HAP2_SCAFFOLD_182
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000109.1	5977086	unplaced-scaffold	HAP2_SCAFFOLD_40
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000110.1	363717	unplaced-scaffold	HAP2_SCAFFOLD_147
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000111.1	245738	unplaced-scaffold	HAP2_SCAFFOLD_173
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000112.1	322250	unplaced-scaffold	HAP2_SCAFFOLD_154
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000113.1	134364	unplaced-scaffold	HAP2_SCAFFOLD_220
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000114.1	55441	unplaced-scaffold	HAP2_SCAFFOLD_315
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000115.1	74785	unplaced-scaffold	HAP2_SCAFFOLD_285
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000116.1	218450	unplaced-scaffold	HAP2_SCAFFOLD_178
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000117.1	133698	unplaced-scaffold	HAP2_SCAFFOLD_221
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000118.1	140756	unplaced-scaffold	HAP2_SCAFFOLD_217
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000119.1	49342	unplaced-scaffold	HAP2_SCAFFOLD_326
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000120.1	84189	unplaced-scaffold	HAP2_SCAFFOLD_267
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000121.1	40163	unplaced-scaffold	HAP2_SCAFFOLD_342
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000122.1	788327	unplaced-scaffold	HAP2_SCAFFOLD_95
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000123.1	249179	unplaced-scaffold	HAP2_SCAFFOLD_171
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000124.1	125614	unplaced-scaffold	HAP2_SCAFFOLD_228
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000125.1	22969	unplaced-scaffold	HAP2_SCAFFOLD_358
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000126.1	177391	unplaced-scaffold	HAP2_SCAFFOLD_195
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000127.1	94956	unplaced-scaffold	HAP2_SCAFFOLD_256
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000128.1	117148	unplaced-scaffold	HAP2_SCAFFOLD_235
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000129.1	36554	unplaced-scaffold	HAP2_SCAFFOLD_349
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000130.1	656846	unplaced-scaffold	HAP2_SCAFFOLD_108
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000131.1	33571	unplaced-scaffold	HAP2_SCAFFOLD_351
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000132.1	41229	unplaced-scaffold	HAP2_SCAFFOLD_337
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000133.1	68595	unplaced-scaffold	HAP2_SCAFFOLD_292
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000134.1	33698	unplaced-scaffold	HAP2_SCAFFOLD_350
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000135.1	468794	unplaced-scaffold	HAP2_SCAFFOLD_132
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000136.1	188653	unplaced-scaffold	HAP2_SCAFFOLD_189
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000137.1	865512	unplaced-scaffold	HAP2_SCAFFOLD_89
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000138.1	10714809	unplaced-scaffold	HAP2_SCAFFOLD_33
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000139.1	729876	unplaced-scaffold	HAP2_SCAFFOLD_100
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000140.1	30041	unplaced-scaffold	HAP2_SCAFFOLD_353
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000141.1	195410	unplaced-scaffold	HAP2_SCAFFOLD_185
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000142.1	76059	unplaced-scaffold	HAP2_SCAFFOLD_278
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000143.1	572508	unplaced-scaffold	HAP2_SCAFFOLD_121
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000144.1	618391	unplaced-scaffold	HAP2_SCAFFOLD_117
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000145.1	260147	unplaced-scaffold	HAP2_SCAFFOLD_167
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000146.1	1730083	unplaced-scaffold	HAP2_SCAFFOLD_60
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000147.1	79507	unplaced-scaffold	HAP2_SCAFFOLD_271
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000148.1	504224	unplaced-scaffold	HAP2_SCAFFOLD_128
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000149.1	542472	unplaced-scaffold	HAP2_SCAFFOLD_123
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000150.1	170745	unplaced-scaffold	HAP2_SCAFFOLD_199
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000151.1	111896	unplaced-scaffold	HAP2_SCAFFOLD_239
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000152.1	80088	unplaced-scaffold	HAP2_SCAFFOLD_270
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000153.1	75198	unplaced-scaffold	HAP2_SCAFFOLD_282
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000154.1	56083	unplaced-scaffold	HAP2_SCAFFOLD_312
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000155.1	102978	unplaced-scaffold	HAP2_SCAFFOLD_247
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000156.1	78675	unplaced-scaffold	HAP2_SCAFFOLD_273
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000157.1	1340169	unplaced-scaffold	HAP2_SCAFFOLD_75
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000158.1	575756	unplaced-scaffold	HAP2_SCAFFOLD_120
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000159.1	39253	unplaced-scaffold	HAP2_SCAFFOLD_345
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000160.1	976733	unplaced-scaffold	HAP2_SCAFFOLD_81
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000161.1	103963	unplaced-scaffold	HAP2_SCAFFOLD_245
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000162.1	29500	unplaced-scaffold	HAP2_SCAFFOLD_354
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000163.1	3988569	unplaced-scaffold	HAP2_SCAFFOLD_45
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000164.1	37080	unplaced-scaffold	HAP2_SCAFFOLD_347
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000165.1	142790	unplaced-scaffold	HAP2_SCAFFOLD_212
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000166.1	89232	unplaced-scaffold	HAP2_SCAFFOLD_262
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000167.1	12924813	unplaced-scaffold	HAP1_SCAFFOLD_26
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000168.1	41096	unplaced-scaffold	HAP2_SCAFFOLD_339
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000169.1	194657	unplaced-scaffold	HAP2_SCAFFOLD_187
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000170.1	513498	unplaced-scaffold	HAP2_SCAFFOLD_126
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000171.1	76855	unplaced-scaffold	HAP2_SCAFFOLD_276
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000172.1	862640	unplaced-scaffold	HAP2_SCAFFOLD_90
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000173.1	292635	unplaced-scaffold	HAP2_SCAFFOLD_165
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000174.1	630697	unplaced-scaffold	HAP2_SCAFFOLD_115
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000175.1	96175	unplaced-scaffold	HAP2_SCAFFOLD_253
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000176.1	1086377	unplaced-scaffold	HAP2_SCAFFOLD_77
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000177.1	78025	unplaced-scaffold	HAP2_SCAFFOLD_274
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000178.1	20585497	unplaced-scaffold	HAP2_SCAFFOLD_19
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000179.1	600034	unplaced-scaffold	HAP2_SCAFFOLD_119
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000180.1	256098	unplaced-scaffold	HAP2_SCAFFOLD_169
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000181.1	516747	unplaced-scaffold	HAP2_SCAFFOLD_124
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000182.1	100597	unplaced-scaffold	HAP2_SCAFFOLD_250
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000183.1	114990	unplaced-scaffold	HAP2_SCAFFOLD_237
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000184.1	173536	unplaced-scaffold	HAP2_SCAFFOLD_197
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000185.1	100619	unplaced-scaffold	HAP2_SCAFFOLD_249
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000186.1	681284	unplaced-scaffold	HAP2_SCAFFOLD_106
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000187.1	42422	unplaced-scaffold	HAP2_SCAFFOLD_335
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000188.1	2342110	unplaced-scaffold	HAP2_SCAFFOLD_53
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000189.1	28396	unplaced-scaffold	HAP2_SCAFFOLD_356
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000190.1	92556	unplaced-scaffold	HAP2_SCAFFOLD_258
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000191.1	836336	unplaced-scaffold	HAP2_SCAFFOLD_92
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000192.1	2641091	unplaced-scaffold	HAP2_SCAFFOLD_50
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000193.1	60355	unplaced-scaffold	HAP2_SCAFFOLD_305
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000194.1	445273	unplaced-scaffold	HAP2_SCAFFOLD_136
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000195.1	321856	unplaced-scaffold	HAP2_SCAFFOLD_155
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000196.1	66235	unplaced-scaffold	HAP2_SCAFFOLD_296
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000197.1	152966	unplaced-scaffold	HAP2_SCAFFOLD_207
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000198.1	48145	unplaced-scaffold	HAP2_SCAFFOLD_329
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000199.1	1051899	unplaced-scaffold	HAP2_SCAFFOLD_78
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000200.1	74827	unplaced-scaffold	HAP2_SCAFFOLD_284
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000201.1	55762	unplaced-scaffold	HAP2_SCAFFOLD_314
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000202.1	906452	unplaced-scaffold	HAP2_SCAFFOLD_85
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000203.1	97917	unplaced-scaffold	HAP2_SCAFFOLD_252
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000204.1	801594	unplaced-scaffold	HAP2_SCAFFOLD_93
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000205.1	226766	unplaced-scaffold	HAP2_SCAFFOLD_177
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000206.1	142926	unplaced-scaffold	HAP2_SCAFFOLD_211
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000207.1	89488	unplaced-scaffold	HAP2_SCAFFOLD_261
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000208.1	416054	unplaced-scaffold	HAP2_SCAFFOLD_140
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000209.1	2410236	unplaced-scaffold	HAP2_SCAFFOLD_52
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000210.1	49516	unplaced-scaffold	HAP2_SCAFFOLD_325
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000211.1	136555	unplaced-scaffold	HAP2_SCAFFOLD_218
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000212.1	397710	unplaced-scaffold	HAP2_SCAFFOLD_143
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000213.1	81295	unplaced-scaffold	HAP2_SCAFFOLD_268
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000214.1	72661	unplaced-scaffold	HAP2_SCAFFOLD_286
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000215.1	55166	unplaced-scaffold	HAP2_SCAFFOLD_316
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000216.1	128009	unplaced-scaffold	HAP2_SCAFFOLD_227
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000217.1	59861	unplaced-scaffold	HAP2_SCAFFOLD_309
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000218.1	67166	unplaced-scaffold	HAP2_SCAFFOLD_294
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000219.1	1035072	unplaced-scaffold	HAP2_SCAFFOLD_79
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000220.1	453341	unplaced-scaffold	HAP2_SCAFFOLD_134
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000221.1	142445	unplaced-scaffold	HAP2_SCAFFOLD_213
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000222.1	358314	unplaced-scaffold	HAP2_SCAFFOLD_148
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000223.1	87788	unplaced-scaffold	HAP2_SCAFFOLD_263
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000224.1	144295	unplaced-scaffold	HAP2_SCAFFOLD_210
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000225.1	91678	unplaced-scaffold	HAP2_SCAFFOLD_260
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000226.1	313811	unplaced-scaffold	HAP2_SCAFFOLD_159
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000227.1	79417	unplaced-scaffold	HAP2_SCAFFOLD_272
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000228.1	21410	unplaced-scaffold	HAP2_SCAFFOLD_360
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000229.1	75927	unplaced-scaffold	HAP2_SCAFFOLD_280
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000230.1	59255	unplaced-scaffold	HAP2_SCAFFOLD_310
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000231.1	7863	unplaced-scaffold	HAP2_SCAFFOLD_363
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000232.1	74882	unplaced-scaffold	HAP2_SCAFFOLD_283
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000233.1	55978	unplaced-scaffold	HAP2_SCAFFOLD_313
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000234.1	550882	unplaced-scaffold	HAP2_SCAFFOLD_122
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000235.1	366504	unplaced-scaffold	HAP2_SCAFFOLD_146
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000236.1	144709	unplaced-scaffold	HAP2_SCAFFOLD_209
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000237.1	48533	unplaced-scaffold	HAP2_SCAFFOLD_327
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000238.1	141017	unplaced-scaffold	HAP2_SCAFFOLD_216
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000239.1	84505	unplaced-scaffold	HAP2_SCAFFOLD_266
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000240.1	230032	unplaced-scaffold	HAP2_SCAFFOLD_175
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000241.1	70711	unplaced-scaffold	HAP2_SCAFFOLD_288
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000242.1	53637	unplaced-scaffold	HAP2_SCAFFOLD_318
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000243.1	129370	unplaced-scaffold	HAP2_SCAFFOLD_225
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000244.1	19953	unplaced-scaffold	HAP2_SCAFFOLD_361
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000245.1	75514	unplaced-scaffold	HAP2_SCAFFOLD_281
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000246.1	57895	unplaced-scaffold	HAP2_SCAFFOLD_311
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000247.1	497125	unplaced-scaffold	HAP2_SCAFFOLD_130
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000248.1	217423	unplaced-scaffold	HAP2_SCAFFOLD_179
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000249.1	69930	unplaced-scaffold	HAP2_SCAFFOLD_290
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000250.1	31625	unplaced-scaffold	HAP2_SCAFFOLD_352
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000251.1	12518582	unplaced-scaffold	HAP2_SCAFFOLD_30
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000252.1	799588	unplaced-scaffold	HAP2_SCAFFOLD_94
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000253.1	1434448	unplaced-scaffold	HAP2_SCAFFOLD_71
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000254.1	141747	unplaced-scaffold	HAP2_SCAFFOLD_214
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000255.1	86699	unplaced-scaffold	HAP2_SCAFFOLD_264
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000256.1	122834	unplaced-scaffold	HAP2_SCAFFOLD_229
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000257.1	67301	unplaced-scaffold	HAP2_SCAFFOLD_293
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000258.1	453854	unplaced-scaffold	HAP2_SCAFFOLD_133
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000259.1	712041	unplaced-scaffold	HAP2_SCAFFOLD_102
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000260.1	437975	unplaced-scaffold	HAP2_SCAFFOLD_138
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000261.1	65981	unplaced-scaffold	HAP2_SCAFFOLD_298
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000262.1	60030	unplaced-scaffold	HAP2_SCAFFOLD_307
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000263.1	385220	unplaced-scaffold	HAP2_SCAFFOLD_144
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000264.1	154878	unplaced-scaffold	HAP2_SCAFFOLD_205
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000265.1	490780	unplaced-scaffold	HAP2_SCAFFOLD_131
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000266.1	320724	unplaced-scaffold	HAP2_SCAFFOLD_157
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000267.1	68898	unplaced-scaffold	HAP2_SCAFFOLD_291
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000268.1	277197	unplaced-scaffold	HAP2_SCAFFOLD_166
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000269.1	1509717	unplaced-scaffold	HAP2_SCAFFOLD_69
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000270.1	77063	unplaced-scaffold	HAP2_SCAFFOLD_275
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000271.1	189547	unplaced-scaffold	HAP2_SCAFFOLD_188
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000272.1	40153	unplaced-scaffold	HAP2_SCAFFOLD_343
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000273.1	40440	unplaced-scaffold	HAP2_SCAFFOLD_340
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000274.1	515814	unplaced-scaffold	HAP2_SCAFFOLD_125
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000275.1	205996	unplaced-scaffold	HAP2_SCAFFOLD_181
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000276.1	246874	unplaced-scaffold	HAP2_SCAFFOLD_172
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000277.1	21884	unplaced-scaffold	HAP2_SCAFFOLD_359
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000278.1	40275	unplaced-scaffold	HAP2_SCAFFOLD_341
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000279.1	208812	unplaced-scaffold	HAP2_SCAFFOLD_180
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000280.1	975869	unplaced-scaffold	HAP2_SCAFFOLD_82
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000281.1	4777038	unplaced-scaffold	HAP2_SCAFFOLD_43
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000282.1	201556	unplaced-scaffold	HAP2_SCAFFOLD_183
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000283.1	7350118	unplaced-scaffold	HAP2_SCAFFOLD_37
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000284.1	36594	unplaced-scaffold	HAP2_SCAFFOLD_348
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000285.1	43012	unplaced-scaffold	HAP2_SCAFFOLD_334
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000286.1	133356	unplaced-scaffold	HAP2_SCAFFOLD_222
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000287.1	103223	unplaced-scaffold	HAP2_SCAFFOLD_246
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000288.1	651040	unplaced-scaffold	HAP2_SCAFFOLD_109
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000289.1	112651	unplaced-scaffold	HAP2_SCAFFOLD_238
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000290.1	172045	unplaced-scaffold	HAP2_SCAFFOLD_198
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000291.1	1358795	unplaced-scaffold	HAP2_SCAFFOLD_74
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000292.1	1590249	unplaced-scaffold	HAP2_SCAFFOLD_68
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000293.1	28559	unplaced-scaffold	HAP2_SCAFFOLD_355
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000294.1	2219489	unplaced-scaffold	HAP2_SCAFFOLD_55
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000295.1	41442	unplaced-scaffold	HAP2_SCAFFOLD_336
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000296.1	738383	unplaced-scaffold	HAP2_SCAFFOLD_96
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000297.1	860817	unplaced-scaffold	HAP2_SCAFFOLD_91
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000298.1	683892	unplaced-scaffold	HAP2_SCAFFOLD_105
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000299.1	122465	unplaced-scaffold	HAP2_SCAFFOLD_231
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000300.1	92637	unplaced-scaffold	HAP2_SCAFFOLD_257
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000301.1	180665	unplaced-scaffold	HAP2_SCAFFOLD_191
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000302.1	122526	unplaced-scaffold	HAP2_SCAFFOLD_230
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000303.1	75943	unplaced-scaffold	HAP2_SCAFFOLD_279
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000304.1	186776	unplaced-scaffold	HAP2_SCAFFOLD_190
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000305.1	978990	unplaced-scaffold	HAP2_SCAFFOLD_80
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000306.1	633159	unplaced-scaffold	HAP2_SCAFFOLD_114
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000307.1	296750	unplaced-scaffold	HAP2_SCAFFOLD_164
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000308.1	498867	unplaced-scaffold	HAP2_SCAFFOLD_129
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000309.1	178757	unplaced-scaffold	HAP2_SCAFFOLD_193
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000310.1	121625	unplaced-scaffold	HAP2_SCAFFOLD_233
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000311.1	161037	unplaced-scaffold	HAP2_SCAFFOLD_202
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000312.1	62152	unplaced-scaffold	HAP2_SCAFFOLD_302
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000313.1	43415	unplaced-scaffold	HAP2_SCAFFOLD_333
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000314.1	195718	unplaced-scaffold	HAP2_SCAFFOLD_184
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000315.1	9163284	unplaced-scaffold	HAP2_SCAFFOLD_35
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000316.1	327553	unplaced-scaffold	HAP2_SCAFFOLD_152
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000317.1	47134	unplaced-scaffold	HAP2_SCAFFOLD_330
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000318.1	27121	unplaced-scaffold	HAP2_SCAFFOLD_357
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000319.1	44183	unplaced-scaffold	HAP2_SCAFFOLD_331
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000320.1	732671	unplaced-scaffold	HAP2_SCAFFOLD_98
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000321.1	115169	unplaced-scaffold	HAP2_SCAFFOLD_236
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000322.1	94971	unplaced-scaffold	HAP2_SCAFFOLD_255
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000323.1	39694	unplaced-scaffold	HAP2_SCAFFOLD_344
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000324.1	173560	unplaced-scaffold	HAP2_SCAFFOLD_196
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000325.1	1627874	unplaced-scaffold	HAP2_SCAFFOLD_66
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000326.1	676709	unplaced-scaffold	HAP2_SCAFFOLD_107
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000327.1	41182	unplaced-scaffold	HAP2_SCAFFOLD_338
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000328.1	37654	unplaced-scaffold	HAP2_SCAFFOLD_346
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000329.1	177811	unplaced-scaffold	HAP2_SCAFFOLD_194
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000330.1	1379100	unplaced-scaffold	HAP2_SCAFFOLD_73
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000331.1	52005	unplaced-scaffold	HAP2_SCAFFOLD_322
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000332.1	120767	unplaced-scaffold	HAP2_SCAFFOLD_234
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000333.1	101131	unplaced-scaffold	HAP2_SCAFFOLD_248
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000334.1	296917	unplaced-scaffold	HAP2_SCAFFOLD_163
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000335.1	646748	unplaced-scaffold	HAP2_SCAFFOLD_110
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000336.1	310933	unplaced-scaffold	HAP2_SCAFFOLD_160
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000337.1	111520	unplaced-scaffold	HAP2_SCAFFOLD_241
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000338.1	92308	unplaced-scaffold	HAP2_SCAFFOLD_259
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000339.1	76874	unplaced-scaffold	HAP2_SCAFFOLD_277
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000340.1	730506	unplaced-scaffold	HAP2_SCAFFOLD_99
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000341.1	646652	unplaced-scaffold	HAP2_SCAFFOLD_111
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000342.1	310767	unplaced-scaffold	HAP2_SCAFFOLD_161
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000343.1	111598	unplaced-scaffold	HAP2_SCAFFOLD_240
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000344.1	610918	unplaced-scaffold	HAP2_SCAFFOLD_118
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000345.1	106852	unplaced-scaffold	HAP2_SCAFFOLD_243
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000346.1	260018	unplaced-scaffold	HAP2_SCAFFOLD_168
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000347.1	1845990	unplaced-scaffold	HAP2_SCAFFOLD_57
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000348.1	194864	unplaced-scaffold	HAP2_SCAFFOLD_186
+GCA_036417975.1	Primary Assembly	Chromosome	Un			JAYMGR010000349.1	509292	unplaced-scaffold	HAP2_SCAFFOLD_127
